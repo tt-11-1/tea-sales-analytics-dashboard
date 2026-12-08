@@ -1,0 +1,57 @@
+[
+  {
+    "campaign": "无活动",
+    "qty": 17110,
+    "revenue": 322656.0
+  },
+  {
+    "campaign": "夏日冰饮节",
+    "qty": 9102,
+    "revenue": 166461.0
+  },
+  {
+    "campaign": "国庆黄金周",
+    "qty": 9668,
+    "revenue": 159056.0
+  },
+  {
+    "campaign": "圣诞限定",
+    "qty": 8402,
+    "revenue": 153655.0
+  },
+  {
+    "campaign": "五一劳动节",
+    "qty": 9009,
+    "revenue": 148052.0
+  },
+  {
+    "campaign": "三八女神节",
+    "qty": 7861,
+    "revenue": 143736.0
+  },
+  {
+    "campaign": "情人节限定",
+    "qty": 8172,
+    "revenue": 134440.0
+  },
+  {
+    "campaign": "618大促",
+    "qty": 3904,
+    "revenue": 66720.0
+  },
+  {
+    "campaign": "元旦促销",
+    "qty": 3875,
+    "revenue": 66567.0
+  },
+  {
+    "campaign": "双十一狂欢",
+    "qty": 3928,
+    "revenue": 65038.0
+  },
+  {
+    "campaign": "春节特惠",
+    "qty": 3216,
+    "revenue": 53106.0
+  }
+]

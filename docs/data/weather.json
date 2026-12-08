@@ -1,0 +1,32 @@
+[
+  {
+    "weather": "高温",
+    "avg_qty": 322.2,
+    "revenue": 159834.0
+  },
+  {
+    "weather": "多云",
+    "avg_qty": 301.5,
+    "revenue": 499668.0
+  },
+  {
+    "weather": "小雨",
+    "avg_qty": 287.4,
+    "revenue": 53137.0
+  },
+  {
+    "weather": "晴",
+    "avg_qty": 273.0,
+    "revenue": 581475.0
+  },
+  {
+    "weather": "雷阵雨",
+    "avg_qty": 237.0,
+    "revenue": 23146.0
+  },
+  {
+    "weather": "阴",
+    "avg_qty": 230.6,
+    "revenue": 162227.0
+  }
+]

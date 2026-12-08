@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>霸王茶姬 - 销量数据分析平台</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+  <header class="header"><div class="header-inner"><div><div class="eyebrow">SALES ANALYTICS · LEARNING PROJECT</div><h1>茶饮销售数据分析看板</h1></div><span class="header-badge">2025 全年模拟数据</span></div></header>
+  <main class="container">
+    <section class="kpi-row">
+      <div class="kpi-card" id="kpi-qty"><div class="kpi-value">--</div><div class="kpi-label">总销量 (杯)</div></div>
+      <div class="kpi-card" id="kpi-rev"><div class="kpi-value">--</div><div class="kpi-label">总营收 (元)</div></div>
+      <div class="kpi-card" id="kpi-records"><div class="kpi-value">--</div><div class="kpi-label">数据记录 (条)</div></div>
+      <div class="kpi-card" id="kpi-member"><div class="kpi-value">--</div><div class="kpi-label">平均会员占比</div></div>
+    </section>
+    <section class="dashboard-grid">
+      <div class="chart-card chart-wide"><h2>月度销量与营收趋势</h2><div id="chart-monthly" class="chart-box"></div></div>
+      <div class="chart-card"><h2>产品销量排名</h2><div id="chart-product" class="chart-box"></div></div>
+      <div class="chart-card"><h2>城市营收排名</h2><div id="chart-city" class="chart-box"></div></div>
+      <div class="chart-card"><h2>季节销售表现</h2><div id="chart-season" class="chart-box"></div></div>
+      <div class="chart-card"><h2>天气与平均销量</h2><div id="chart-weather" class="chart-box"></div></div>
+      <div class="chart-card"><h2>营销活动贡献</h2><div id="chart-campaign" class="chart-box"></div></div>
+      <div class="chart-card"><h2>折扣等级表现</h2><div id="chart-discount" class="chart-box"></div></div>
+    </section>
+  </main>
+  <footer>学习项目 · 数据由学习材料截图整理重建 · 不代表品牌真实经营数据</footer>
+  <script src="/js/charts.js"></script>
+</body></html>

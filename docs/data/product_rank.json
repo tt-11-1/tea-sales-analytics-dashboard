@@ -1,0 +1,42 @@
+[
+  {
+    "product": "伯牙绝弦",
+    "qty": 22690,
+    "revenue": 344849.0
+  },
+  {
+    "product": "鸭屎香柠檬茶",
+    "qty": 12480,
+    "revenue": 240201.0
+  },
+  {
+    "product": "桃桃乌龙",
+    "qty": 11846,
+    "revenue": 215574.0
+  },
+  {
+    "product": "茉莉雪芽",
+    "qty": 11223,
+    "revenue": 183057.0
+  },
+  {
+    "product": "芝芝葡萄",
+    "qty": 10725,
+    "revenue": 233495.0
+  },
+  {
+    "product": "满杯橙意",
+    "qty": 5853,
+    "revenue": 100044.0
+  },
+  {
+    "product": "桂花弄",
+    "qty": 5086,
+    "revenue": 85917.0
+  },
+  {
+    "product": "青柑普洱",
+    "qty": 4344,
+    "revenue": 76350.0
+  }
+]

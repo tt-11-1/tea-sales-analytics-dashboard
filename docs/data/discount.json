@@ -1,0 +1,22 @@
+[
+  {
+    "discount_level": "无折扣",
+    "qty": 46350,
+    "revenue": 853075.0
+  },
+  {
+    "discount_level": "九折",
+    "qty": 26849,
+    "revenue": 441548.0
+  },
+  {
+    "discount_level": "八八折",
+    "qty": 3904,
+    "revenue": 66720.0
+  },
+  {
+    "discount_level": "八五折",
+    "qty": 7144,
+    "revenue": 118144.0
+  }
+]
